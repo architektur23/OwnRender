@@ -36,7 +36,8 @@ For architects and architecture offices: architectural visualization straight fr
 - **Floor plans (new in 1.1):** floor-plan designs from your exterior walls – rooms, doors, windows and furniture, in several variants. Existing floor plans can be furnished in three styles: plan style, rendered or sketch. The AI delivers designs as images, not Revit elements; you check dimensions, codes and structure yourself.
 - **Precise control from Revit:** pixel-accurate mask from Revit element selection (with occlusion), line image for better geometry, Revit materials added to the prompt.
 - **Edit like in an image editor:** layers, brush and eraser, high-resolution regions, before/after slider, prompt chips like dusk, winter, people.
-- **Output:** PNG, JPG and layered Photoshop file (PSD), upscaling to 2×, 4K or 8K.
+- **Save Revit views as images, free of charge:** PNG or JPG up to 4096 px wide, no license, AI or API key needed.
+- **Output:** layered Photoshop file (PSD), upscaling to 2×, 4K or 8K.
 - **Costs under control:** cost estimate before every rendering, counter per project, no automatic retries.
 
 <p align="center">
@@ -72,7 +73,9 @@ Your Revit file stays on your computer, and so do geometry and BIM data. Only th
 3. Accept the license agreement, choose your Revit versions (2025, 2026 and/or 2027) and install.
 4. Start Revit. The **OwnRender** tab appears in the ribbon.
 
-The trial runs for 14 days with all features from the first start – no account, no payment details. Then set up your AI provider and enter your license key as described in the [guide](https://ownrender.com/en/guide).
+The trial runs for 14 days with all features from the first start – no account, no payment details. Set up your AI provider as described in the [guide](https://ownrender.com/en/guide).
+
+After the trial, these functions require a license: generating AI images (including AI upscaling), "Place on Revit sheet" and "Place as underlay in view". All other functions can be used free of charge without a license, for example capturing views, editing layers, presets, saving images and exporting to the web app. The [license agreement](https://ownrender.com/en/terms) applies.
 
 **For IT:** silent install with `OwnRender-Setup.exe /silent /accepteula` (installs for all included Revit versions; pick specific ones with e.g. `/years:2025,2026`), uninstall with `/uninstall /silent`.
 
@@ -107,7 +110,8 @@ Für Architekten und Planungsbüros: Architekturvisualisierung direkt aus dem BI
 - **Grundrisse (neu in 1.1):** Grundriss-Entwürfe aus den Außenwänden – Räume, Türen, Fenster und Möbel, in mehreren Varianten. Vorhandene Grundrisse möbliert OwnRender in drei Stilen: Planstil, gerendert oder Skizze. Die KI liefert Entwürfe als Bild, keine Revit-Bauteile; Maße, Normen und Tragwerk prüfen Sie selbst.
 - **Präzise Steuerung aus Revit:** pixelgenaue Maske aus der Elementauswahl (mit Verdeckung), Kantenbild für bessere Geometrietreue, Revit-Materialien im Prompt.
 - **Bearbeiten wie in der Bildbearbeitung:** Ebenen, Pinsel und Radierer, hochaufgelöste Ausschnitte, Vorher/Nachher mit Trennlinie, Prompt-Bausteine wie Abendstimmung, Winter, Personen.
-- **Ausgabe:** PNG, JPG und Photoshop-Datei mit Ebenen (PSD), Hochskalieren auf 2×, 4K oder 8K.
+- **Revit-Ansichten kostenlos als Bild speichern:** PNG oder JPG bis 4096 px Breite, ohne Lizenz, KI oder API-Key.
+- **Ausgabe:** Photoshop-Datei mit Ebenen (PSD), Hochskalieren auf 2×, 4K oder 8K.
 - **Kosten im Griff:** Kostenschätzung vor jedem Rendering, Zähler pro Projekt, keine automatischen Wiederholungen.
 
 <p align="center">
@@ -116,7 +120,7 @@ Für Architekten und Planungsbüros: Architekturvisualisierung direkt aus dem BI
 
 ### Ihre KI, Ihre Kosten
 
-Sie nutzen Ihren eigenen Zugang zu Google Gemini (Nano Banana), OpenAI (GPT Image) oder OpenRouter – oder rechnen kostenlos und lokal mit ComfyUI auf Ihrer eigenen NVIDIA-Grafikkarte. Keine Credit-Pakete bei uns, kein Aufschlag: Sie zahlen direkt die Preise des Anbieters.
+Sie nutzen Ihren eigenen Zugang zu Google Gemini (Nano Banana), OpenAI (GPT Image) oder OpenRouter – oder rechnen lokal und ohne KI-Kosten mit ComfyUI auf Ihrer eigenen NVIDIA-Grafikkarte. Keine Credit-Pakete bei uns, kein Aufschlag: Sie zahlen direkt die Preise des Anbieters.
 
 ### Datenschutz
 
@@ -136,7 +140,9 @@ Ihre Revit-Datei bleibt auf Ihrem Rechner, ebenso Geometrie und Bauteildaten. An
 3. Lizenzvertrag bestätigen, die Revit-Versionen auswählen (2025, 2026 und/oder 2027) und installieren.
 4. Revit starten. Im Menüband erscheint der Tab **OwnRender**.
 
-Die Testversion läuft ab dem ersten Start 14 Tage mit allen Funktionen – kein Konto, keine Zahlungsdaten. Danach richten Sie Ihren KI-Anbieter ein und geben Ihren Lizenzschlüssel ein, wie in der [Anleitung](https://ownrender.com/anleitung) beschrieben.
+Die Testversion läuft ab dem ersten Start 14 Tage mit allen Funktionen – kein Konto, keine Zahlungsdaten. Ihren KI-Anbieter richten Sie ein, wie in der [Anleitung](https://ownrender.com/anleitung) beschrieben.
+
+Nach der Testphase brauchen diese Funktionen eine Lizenz: KI-Bilder erzeugen (einschließlich Hochskalieren mit KI), „Auf Revit-Plan setzen“ und „Als Unterlage in Ansicht legen“. Alle anderen Funktionen sind ohne Lizenz kostenlos nutzbar, zum Beispiel Ansichten aufnehmen, Ebenen bearbeiten, Presets, Bilder speichern und der Export zur Web-App. Es gilt der [Lizenzvertrag](https://ownrender.com/eula).
 
 **Für die IT:** Stille Installation mit `OwnRender-Setup.exe /silent /accepteula` (installiert für alle enthaltenen Revit-Versionen; einzelne Versionen mit z. B. `/years:2025,2026`), Deinstallation mit `/uninstall /silent`.
 
