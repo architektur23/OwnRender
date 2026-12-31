@@ -81,9 +81,10 @@ After the trial, these functions require a license: generating AI images (includ
 
 Each release lists the SHA-256 checksum of the installer.
 
-### License, purchase and support
+### License and support
 
-- Buy a license: [ownrender.com/en/#pricing](https://ownrender.com/en/#pricing)
+- License and prices: [ownrender.com/en/#pricing](https://ownrender.com/en/#pricing) (online purchase is not available yet)
+- Would you like to test longer than 14 days? Write to [support@ownrender.com](mailto:support@ownrender.com) and we will send you a free extended trial license for another 30 days.
 - License agreement (EULA): [ownrender.com/en/terms](https://ownrender.com/en/terms)
 - Support: [support@ownrender.com](mailto:support@ownrender.com) – please include your OwnRender and Revit versions.
 
@@ -148,9 +149,10 @@ Nach der Testphase brauchen diese Funktionen eine Lizenz: KI-Bilder erzeugen (ei
 
 Zu jedem Release ist die SHA-256-Prüfsumme des Installers angegeben.
 
-### Lizenz, Kauf und Support
+### Lizenz und Support
 
-- Lizenz kaufen: [ownrender.com/#preise](https://ownrender.com/#preise)
+- Lizenz und Preise: [ownrender.com/#preise](https://ownrender.com/#preise) (der Online-Kauf ist noch nicht verfügbar)
+- Möchten Sie länger als 14 Tage testen? Schreiben Sie uns an [support@ownrender.com](mailto:support@ownrender.com), dann schicken wir Ihnen kostenlos eine verlängerte Testlizenz für weitere 30 Tage.
 - Lizenzvertrag (EULA): [ownrender.com/eula](https://ownrender.com/eula)
 - Support: [support@ownrender.com](mailto:support@ownrender.com) – bitte nennen Sie Ihre OwnRender- und Revit-Version.
 
